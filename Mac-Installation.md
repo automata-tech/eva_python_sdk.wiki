@@ -1,4 +1,4 @@
-# Tool Setup
+# Mac Installation Setup
 
 Open **Terminal**
 
